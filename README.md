@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # GatePassQR Technical Handover
 
 GatePassQR is a Laravel 13 application for campus identity, gate transactions, visitor passes, laboratory/office access, occupancy, reporting, audit, and backup recovery. It requires PHP 8.5 and the PHP extensions in `composer.json`; browser assets are in `resources/`.
@@ -30,3 +31,7 @@ GatePassQR is a Laravel 13 application for campus identity, gate transactions, v
 ## Verification
 
 Run the focused suites with `php artisan test --compact tests/Feature/SecurityReviewTest.php tests/Feature/DigitalIdVerificationTest.php tests/Feature/BackupRecoveryTest.php`. See [the test matrix](docs/TEST-MATRIX.md), [security review](docs/SECURITY.md), and [role guides](docs/USER-GUIDES.md).
+=======
+hiii
+hello
+>>>>>>> 808e3b1874f413b97a0eec13b974d6df2ecb91f3
