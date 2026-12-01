@@ -2,6 +2,7 @@
 
 namespace App\Services;
 
+use DateTimeInterface;
 use Illuminate\Contracts\Encryption\DecryptException;
 use Illuminate\Support\Facades\Crypt;
 use Illuminate\Support\Str;
@@ -40,11 +41,21 @@ class CredentialTokenService
         ]);
     }
 
-    public function forGatePass(int $id): string
+    public function forGatePass(int $id, ?DateTimeInterface $expiresAt = null): string
     {
         return $this->encode([
             'type' => 'gate_pass',
             'id' => $id,
+            'expires' => $expiresAt?->getTimestamp() ?? now()->addSeconds(30)->timestamp,
+            'nonce' => Str::random(24),
+        ]);
+    }
+
+    public function forMobileAccount(int $userId): string
+    {
+        return $this->encode([
+            'type' => 'member_account',
+            'id' => $userId,
             'expires' => now()->addSeconds(30)->timestamp,
             'nonce' => Str::random(24),
         ]);

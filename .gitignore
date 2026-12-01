@@ -14,6 +14,17 @@
 /.zed
 /auth.json
 /node_modules
+/GatePass_qr/.dart_tool/
+/GatePass_qr/build/
+/GatePass_qr/.idea/
+/GatePass_qr/.flutter-plugins
+/GatePass_qr/.flutter-plugins-dependencies
+/GatePass_qr/android/.gradle/
+/GatePass_qr/android/local.properties
+/GatePass_qr/ios/Flutter/Generated.xcconfig
+/GatePass_qr/ios/Flutter/flutter_export_environment.sh
+/GatePass_qr/ios/Pods/
+/GatePass_qr/ios/.symlinks/
 /public/build
 /public/fonts-manifest.dev.json
 /public/hot
